@@ -1,0 +1,1 @@
+[Altair OptiStruct](https://help.altair.com/hwsolvers/os/topics/solvers/os/h5_file_r.htm)
